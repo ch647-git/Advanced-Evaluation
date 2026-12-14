@@ -80,4 +80,5 @@ https://cloud.langfuse.com/project/cmwxauj2800qjad0eeqvbuut3/experiments/results
 - PR שעבר: https://github.com/af4080/Advanced-Evaluation/pull/1
 - PR שנחסם: https://github.com/af4080/Advanced-Evaluation/pull/2
 - הערת ה־Action ב־PR החסום: https://github.com/af4080/Advanced-Evaluation/pull/2#issuecomment-7708407940
+- צילום ההערה: [pr2-gate-comment.png](./pr2-gate-comment.png)
 - `base-v1` מוגן ושם ה־check הנדרש הוא `gate`.
