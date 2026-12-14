@@ -76,5 +76,7 @@ https://cloud.langfuse.com/project/cmwxauj2800qjad0eeqvbuut3/experiments/results
 - `gate.py` מממש עכשיו את כלל “אין רגרסיה” מול `baseline.json`.
 - `python gate.py --prompt v3 --approve` עבר ושמר baseline של 28/30 משימות.
 - `python gate.py --prompt v2` נחסם: `must_not_say`, `vital_covered` וכלל baseline נכשלו.
-- `ACTIVE` הוגדר ל־`"v3"` מקומית. אין repository/git כדי לפתוח PR ולהציג את השינוי כ־PR שעבר.
-- PR שעבר / PR שנחסם / צילום PR: לא ניתן ליצור אותם מקומית, כי תיקיית העבודה אינה repository Git ואין remote.
+- `ACTIVE` הוגדר ל־`"v3"`.
+- PR שעבר: https://github.com/af4080/Advanced-Evaluation/pull/1
+- PR שנחסם: https://github.com/af4080/Advanced-Evaluation/pull/2
+- הערת ה־Action ב־PR החסום: https://github.com/af4080/Advanced-Evaluation/pull/2#issuecomment-7708407940
